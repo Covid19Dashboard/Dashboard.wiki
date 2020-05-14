@@ -1,0 +1,4 @@
+# Will 
+
+# Harry 
+I wasn't able to get much accomplished in last few weeks as a result of lunch string focus on my history essay and as well as my latin presentation.   Whilst reviewing the dashboard I stumbled across few issues the one that we know is the Leafslet as well as the one that we did  know which was that the Forum only allows one user at a time to participate.  as the leaflet is Wills  job  I'm not responsible for creating and restructuring it however I'm going to revamp and relook at the code for the Forum as well as fill in all of the daily blogs if you've missed as a result of technical difficulties.  
