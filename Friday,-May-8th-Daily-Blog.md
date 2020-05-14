@@ -2,4 +2,4 @@
 Today, I added the adaptable graph to the website. The graph was easy to implement, as I already had the basic framework, and I only needed to do some basic revisions. I also incorporated the map into the Map tab of the website, but I am experiencing some issues with the map loading. I used the || (and) feature of JS in my if statements so people can put in either a State or Province or a Country.
 
 # Harry
-(talk about ideas for the project)
+Today, I added created an animated graph. Getting the data onto the graph was quite simplistic as I had experience with this however the challenge was to create a bar that when selected would display all the data. Whilst doing this I found a cool feature that allowed me to add multiple sets of data and then take it away. For example if I want to only see the deaths and the infected I could go to the top right and unselected the recovered table however this isn't ready yet and my hope for the next day is to add this feature in.       
