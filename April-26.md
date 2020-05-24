@@ -1,3 +1,23 @@
+# Daily Goal:
+
+## Harry 
+## Will 
+
+# Progress Images:
+
+## Harry 
+## Will 
+
+# Reflection and Completion: 
+
+
+## Harry 
+## Will 
+
+
+
+
+
 # Will 
 Today was the first day I revised the data and encountered some errors in doing so. At first, the python code failed due to errors in the positioning of the data, but I eventually managed to correct it. After that, there were a few errors in the map generation, but I used inspect element to solve the problem
 
