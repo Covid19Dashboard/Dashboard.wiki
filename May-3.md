@@ -1,3 +1,15 @@
+# Daily Goal:
+## Harry
+## Will
+# Progress Images:
+## Harry
+## Will
+# Reflection and Completion:
+## Harry
+## Will
+
+
+
 # Will
 Today I incorporated all of my code into Harry's code. This included adding the map to its specific tab, and this is where I first discovered the loading error. The error is that the leaflet map won't load when inside the "tabs" of the website that Harry made.
 
