@@ -2,6 +2,7 @@
 
 ## Harry 
 ## Will 
+My goal today was to think of and agree upon a final idea for the layout and structure of the website, as well as how it's going to work.
 
 # Progress Images:
 
@@ -13,16 +14,8 @@
 
 ## Harry 
 ## Will 
+The meeting, in my opinion, was a great success. We both had lots of ideas and agreed on what we would do and what we wanted fairly quickly. Next design day I hope we will be able to quickly produce an incomplete website with the structure intact and the map ready. If we can't manage to do this, then there is a major problem.
 
-
-
-
-
-
-
-# Will
-
-Before the project started, Harry reached out to me and asked if I wanted to partner up with him. I accepted because I know Harry is a hard worker and we would work together well to achieve something great. During our first meeting, we exchanged ideas and agreed on a number of things, including plans for a chat forum and possible Dow Jones Average graphs. We also agreed that we would use Harry's method of making site pages by using disappearing tabs in one site.
 
 # Harry
 
