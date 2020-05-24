@@ -1,3 +1,25 @@
+# Daily Goal:
+
+## Harry 
+## Will 
+
+# Progress Images:
+
+## Harry 
+## Will 
+
+# Reflection and Completion: 
+
+
+## Harry 
+## Will 
+
+
+
+
+
+
+
 # Will
 
 Before the project started, Harry reached out to me and asked if I wanted to partner up with him. I accepted because I know Harry is a hard worker and we would work together well to achieve something great. During our first meeting, we exchanged ideas and agreed on a number of things, including plans for a chat forum and possible Dow Jones Average graphs. We also agreed that we would use Harry's method of making site pages by using disappearing tabs in one site.
