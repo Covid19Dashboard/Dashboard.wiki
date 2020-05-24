@@ -1,3 +1,23 @@
+# Daily Goal:
+
+## Harry 
+## Will 
+
+# Progress Images:
+
+## Harry 
+## Will 
+
+# Reflection and Completion: 
+
+
+## Harry 
+## Will 
+
+
+
+
+
 # Will
 Today I didn't do much other than going over and fixing/improving/bug checking Harry's work. There were a few minor things I needed to do, like re-organizing code and changing text and background colour.
 
