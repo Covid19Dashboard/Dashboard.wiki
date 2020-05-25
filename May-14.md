@@ -1,9 +1,9 @@
 # Daily Goal:
 
 ## Harry 
-Today I was unable to get  a lot as I was hindered  my Latin presentation as well as my history essay. 
+Today I was unable to get a lot as I was hindered by my Latin presentation as well as my history essay. 
 ## Will 
-
+Today I need to add a graph to the website.
 
 # Reflection and Completion: 
 
