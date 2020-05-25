@@ -6,11 +6,6 @@ My gold for today is to change the covid-19 draft from all countries  two ones t
 My goal for today is to worked on making the choropleth map.
 
 
-# Progress Images:
-
-## Harry 
-## Will 
-
 # Reflection and Completion: 
 
 
