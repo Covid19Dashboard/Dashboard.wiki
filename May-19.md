@@ -5,10 +5,6 @@ My goal today is to make up the days that I have missed as a result of other var
 ## Will 
 Today I fixed the map bug where it wouldn't work inside the containers.
 
-# Progress Images:
-
-## Harry 
-## Will 
 
 # Reflection and Completion: 
 
