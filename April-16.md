@@ -5,10 +5,6 @@ My goal for today is to set up a meeting with Will to discuss and analyze our id
 ## Will 
 My goal today was to think of and agree upon a final idea for the layout and structure of the website, as well as how it's going to work.
 
-# Progress Images:
-
-## Harry 
-## Will 
 
 # Reflection and Completion: 
 
