@@ -1,6 +1,7 @@
 # Daily Goal:
 
-## Harry and Will:  The goal for today is simple check for any bugs as well as import the new data for the 24th. 
+## Harry and Will:  
+The goal for today is simple check for any bugs as well as import the new data for the 24th. 
  
 
 # Reflection and Completion: 
