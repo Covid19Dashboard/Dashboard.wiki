@@ -4,10 +4,6 @@
 Today I was unable to get  a lot as I was hindered  my Latin presentation as well as my history essay. 
 ## Will 
 
-# Progress Images:
-
-## Harry 
-## Will 
 
 # Reflection and Completion: 
 
