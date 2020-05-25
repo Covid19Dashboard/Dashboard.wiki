@@ -4,10 +4,6 @@
 Today I hope to meet with Will and discuss more ideas on the topic of what to add into our dashboard in order to reach that 7/8 category.  
 ## Will 
 
-# Progress Images:
-
-## Harry 
-## Will 
 
 # Reflection and Completion: 
 
