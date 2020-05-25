@@ -5,10 +5,6 @@ Today's goal is to start coding framework for my website includes creating an an
 ## Will
 Bug fixing, organizing and reviewing Harry's framework website, and adding the first rendition of the map.
 
-# Progress Images:
-
-## Harry 
-## Will 
 
 # Reflection and Completion: 
 
